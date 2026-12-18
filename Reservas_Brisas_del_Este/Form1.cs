@@ -14,7 +14,7 @@ namespace Reservas_Brisas_del_Este
         {
             switch (cboTipo.Text)
             {
-                case "Sencillo": return 2000m;
+                case "Sencilla": return 2000m;
                 case "Doble": return 3200m;
                 case "Suite": return 5500m;
                 default: return 0m;
